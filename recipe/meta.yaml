@@ -1,13 +1,13 @@
 {% set name = "testcontainers" %}
-{% set version = "4.15.0" %}
+{% set version = "4.16.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/testcontainers-{{ version }}.tar.gz
-  sha256: 085cde086337632e19002719460b7b80bbab2bdd51bb3ea04f77d0de96504706
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/testcontainers-{{ version }}.tar.gz
+  sha256: 9de5b02fd5267732fcfd07b3ef7aaef88f269cfededf018469979032135c3918
 
 build:
   noarch: python
